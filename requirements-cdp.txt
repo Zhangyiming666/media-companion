@@ -1,0 +1,2 @@
+# Optional isolated Chrome control
+playwright>=1.60,<2
